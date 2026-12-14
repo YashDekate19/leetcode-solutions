@@ -82,6 +82,7 @@ Leetcode Solutions
 | [3783-mirror-distance-of-an-integer](https://github.com/YashDekate19/leetcode-solutions/tree/master/3783-mirror-distance-of-an-integer) |
 | [3870-count-commas-in-range](https://github.com/YashDekate19/leetcode-solutions/tree/master/3870-count-commas-in-range) |
 | [3895-count-digit-appearances](https://github.com/YashDekate19/leetcode-solutions/tree/master/3895-count-digit-appearances) |
+| [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/YashDekate19/leetcode-solutions/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -192,6 +193,7 @@ Leetcode Solutions
 | [2221-find-triangular-sum-of-an-array](https://github.com/YashDekate19/leetcode-solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/YashDekate19/leetcode-solutions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/YashDekate19/leetcode-solutions/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/YashDekate19/leetcode-solutions/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## Bit Manipulation
 |  |
 | ------- |
